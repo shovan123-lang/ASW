@@ -1,3 +1,4 @@
+ASW_AYR_.HTM
 ASW_BOGN.HTM
 ASW_BREA.HTM
 ASW_MINE.HTM
@@ -57,6 +58,10 @@ FIN00034.HTM
 FIN00035.HTM
 FIN00036.HTM
 FIN00037.HTM
+FIN00038.HTM
+FIN00039.HTM
+FIN0003A.HTM
+FIN0003B.HTM
 PONTIN-1.HTM
 PONTINS_.HTM
 SKEGNESS.HTM
@@ -70,6 +75,7 @@ card_274.html
 card_275.html
 card_276.html
 card_293.html
+card_344.html
 press.html
 ratings_overall.html
 ratings_singles.html
